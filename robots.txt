@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kkrume.github.io/nutrientsdb/sitemap.xml
